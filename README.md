@@ -1,0 +1,1 @@
+This project is the implementation of Gale Shapley algorithm in C++, using relevant data structures. The system allocates different courses to students, on the basis of capacity of the courses and preferences filled by the students.
